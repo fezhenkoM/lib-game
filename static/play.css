@@ -48,7 +48,10 @@ p { margin: 0; }
 .ans { border: 0; background: var(--oc); color: #fff; border-radius: 16px; padding: 18px 16px; text-align: left; display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 20px; box-shadow: 0 5px 0 rgba(30,34,64,.25); cursor: pointer; animation: rise .35s ease both; line-height: 1.2; min-height: 68px; }
 .ans:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(30,34,64,.25); }
 .ans .ol { font-family: var(--f-pixel); font-size: 12px; background: rgba(255,255,255,.25); border-radius: 6px; padding: 7px 7px 5px; flex: none; }
-.ans.sel { outline: 4px solid var(--ink); outline-offset: 3px; }
+.ans { -webkit-appearance: none; appearance: none; outline: none; }
+.ans:focus, .ans:focus-visible { outline: none; }
+/* selected answer: frame drawn INSIDE the button, so iOS Safari leaves no ghost stripes after the screen changes */
+.ans.sel { outline: none; box-shadow: inset 0 0 0 4px var(--ink), 0 5px 0 rgba(30,34,64,.25); }
 .ans.fade { opacity: .45; }
 .answers.grid { display: grid; grid-template-columns: 1fr 1fr; }
 .answers.grid .ans { font-size: 17px; padding: 16px 12px; min-height: 76px; }
