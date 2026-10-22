@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life is Beautiful — большой экран</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/host.css">
+</head>
+<body class="paper host">
+<div class="margin-line"></div>
+<header class="top">
+  <div class="brand">LIFE IS BEAUTIFUL <span>·</span> WHEN WE WERE KIDS</div>
+  <div class="where"><span id="where"></span><i id="conn" class="conn"></i></div>
+</header>
+<main id="stage"></main>
+<div id="join" class="join-overlay" hidden></div>
+<div id="help" class="help-overlay" hidden>
+  <div class="help-card">
+    <h2>Управление</h2>
+    <dl>
+      <dt>→ / пробел</dt><dd>дальше</dd>
+      <dt>←</dt><dd>назад</dd>
+      <dt>F</dt><dd>во весь экран</dd>
+      <dt>J</dt><dd>показать QR для подключения</dd>
+      <dt>M</dt><dd>ввести ответы вручную (если телефоны подвели)</dd>
+      <dt>Shift+M</dt><dd>убрать ручной ввод</dd>
+      <dt>R</dt><dd>обнулить ответы на текущий вопрос</dd>
+      <dt>G</dt><dd>перейти к экрану по номеру</dd>
+      <dt>Shift+N</dt><dd>начать игру с нуля (перед вечеринкой, после репетиции)</dd>
+      <dt>H</dt><dd>эта подсказка</dd>
+    </dl>
+    <p>Кликер для презентаций тоже работает.</p>
+  </div>
+</div>
+<nav class="ctrl" id="ctrl">
+  <button data-a="prev" title="Назад (←)">◀</button>
+  <span id="ctrl-step">0/0</span>
+  <button data-a="next" title="Дальше (→)">▶</button>
+  <button data-a="join" title="QR (J)">QR</button>
+  <button data-a="full" title="Во весь экран (F)">⛶</button>
+  <button data-a="help" title="Подсказка (H)">?</button>
+</nav>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/qrcode.js"></script>
+<script src="/static/common.js"></script>
+<script src="/static/host.js"></script>
+</body>
+</html>

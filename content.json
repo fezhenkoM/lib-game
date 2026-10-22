@@ -1,0 +1,1381 @@
+{
+ "title": "Life is beautiful",
+ "subtitle": "When we were kids",
+ "wifi": "",
+ "wifiPassword": "",
+ "guests": [
+  {
+   "id": "margo",
+   "name": "Марго",
+   "g": "f",
+   "avatar": "media/avatars/margo-2.jpg",
+   "photo": "media/guests/margo-2.jpg"
+  },
+  {
+   "id": "lesha",
+   "name": "Лёша",
+   "g": "m",
+   "avatar": "media/avatars/lesha.jpg",
+   "photo": "media/guests/lesha.jpg"
+  },
+  {
+   "id": "anya",
+   "name": "Энн",
+   "g": "f",
+   "avatar": "media/avatars/anya.jpg",
+   "photo": "media/guests/anya.jpg"
+  },
+  {
+   "id": "pasha",
+   "name": "Паштет",
+   "g": "m",
+   "avatar": "media/avatars/pasha.jpg",
+   "photo": "media/guests/pasha.jpg"
+  },
+  {
+   "id": "sanya",
+   "name": "Саня",
+   "g": "f",
+   "avatar": "media/avatars/sanya.jpg",
+   "photo": "media/guests/sanya.jpg"
+  },
+  {
+   "id": "vlad",
+   "name": "Влад",
+   "g": "m",
+   "avatar": "media/avatars/vlad.jpg",
+   "photo": "media/guests/vlad.jpg"
+  },
+  {
+   "id": "alina",
+   "name": "Алина",
+   "g": "f",
+   "avatar": "media/avatars/alina.jpg",
+   "photo": "media/guests/alina.jpg"
+  },
+  {
+   "id": "vlad2",
+   "name": "Влэд",
+   "g": "m",
+   "avatar": "media/avatars/vlad2.jpg",
+   "photo": "media/guests/vlad2.jpg"
+  },
+  {
+   "id": "kate",
+   "name": "Кейт",
+   "g": "f",
+   "avatar": "media/avatars/kate.jpg",
+   "photo": "media/guests/kate.jpg"
+  },
+  {
+   "id": "anton",
+   "name": "Антон",
+   "g": "m",
+   "avatar": "media/avatars/anton.jpg",
+   "photo": "media/guests/anton.jpg"
+  },
+  {
+   "id": "dash",
+   "name": "Дэш",
+   "avatar": "media/avatars/dash.jpg",
+   "photo": "media/guests/dash.jpg",
+   "g": "f"
+  }
+ ],
+ "couples": [
+  {
+   "id": "anya-pasha",
+   "name": "Энн и Паштет",
+   "members": [
+    "anya",
+    "pasha"
+   ]
+  },
+  {
+   "id": "sanya-vlad",
+   "name": "Саня и Влад",
+   "members": [
+    "sanya",
+    "vlad"
+   ]
+  },
+  {
+   "id": "alina-vlad",
+   "name": "Алина и Влэд",
+   "members": [
+    "alina",
+    "vlad2"
+   ]
+  },
+  {
+   "id": "kate-anton",
+   "name": "Кейт и Антон",
+   "members": [
+    "kate",
+    "anton"
+   ]
+  },
+  {
+   "id": "dash-jen",
+   "name": "Дэш и Йен",
+   "members": [
+    "dash",
+    "ian"
+   ]
+  },
+  {
+   "id": "margo-lesha",
+   "name": "Марго и Лёша",
+   "members": [
+    "margo",
+    "lesha"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "type": "title",
+   "kicker": "Раунд 1",
+   "title": "Насколько мы одинаковые?",
+   "text": "Мы росли в разных семьях, городах и даже странах.\nСначала угадайте ответ компании, потом честно ответьте про себя."
+  },
+  {
+   "type": "question",
+   "id": "q-blanket",
+   "kicker": "Вопрос 01 · Сколько нас?",
+   "text": "Ты {строил|строила} дома из одеял и подушек?",
+   "options": [
+    "Да",
+    "Нет"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Да",
+    "text": "Сколько из нас строили дома из одеял и подушек?"
+   },
+   "stat": {
+    "option": "Да",
+    "label": "строили дома из одеял и подушек"
+   },
+   "story": {
+    "photos": [
+     "media/q/blanket-1.jpg",
+     "media/q/blanket-2.jpg",
+     "media/q/blanket-3.jpg",
+     "media/q/blanket-4.jpg"
+    ],
+    "by": [
+     "anya",
+     "alina",
+     "dash",
+     "margo"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-brick",
+   "kicker": "Вопрос 02 · Наши сокровища",
+   "text": "У тебя был Brick Game — тот самый «тетрис»?",
+   "options": [
+    "Да",
+    "Нет"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Да",
+    "text": "Сколько из нас играли в Brick Game?"
+   },
+   "stat": {
+    "option": "Да",
+    "label": "играли в Brick Game"
+   },
+   "story": {
+    "photos": [
+     "media/q/brick-1.jpg",
+     "media/q/brick-2.jpg",
+     "media/q/brick-3.jpg",
+     "media/q/brick-4.jpg",
+     "media/q/brick-5.jpg"
+    ],
+    "by": [
+     "vlad2",
+     "pasha",
+     "dash",
+     "lesha",
+     "margo"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-catdog",
+   "kicker": "Вопрос 03 · Правда или нет?",
+   "text": "Ты {смотрел|смотрела} «КотоПса»?",
+   "options": [
+    "Да",
+    "Нет"
+   ],
+   "predict": {
+    "kind": "half",
+    "target": "Да",
+    "text": "Правда ли, что больше половины из нас смотрели «КотоПса»?",
+    "options": [
+     "Правда",
+     "Неправда"
+    ],
+    "resultLabel": "смотрели «КотоПса»"
+   },
+   "story": {
+    "photo": "media/q/catdog.jpg",
+    "by": "anton"
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-bread",
+   "kicker": "Вопрос 04 · Общее воспоминание",
+   "text": "Ты {отгрызал|отгрызала} горбушку, пока {нёс|несла} хлеб из магазина?",
+   "options": [
+    "Конечно",
+    "Нет, доносил(а) целым"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Конечно",
+    "text": "Сколько из нас не доносили хлеб из магазина целым?"
+   },
+   "stat": {
+    "option": "Конечно",
+    "label": "не доносили хлеб из магазина целым"
+   },
+   "story": {
+    "photos": [
+     "media/q/bread-1.jpg",
+     "media/q/bread-2.jpg",
+     "media/q/bread-3.jpg",
+     "media/q/bread-4.jpg"
+    ],
+    "by": [
+     "anya",
+     "alina",
+     "dash",
+     "margo"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-music",
+   "kicker": "Вопрос 05 · Выбери свою сторону",
+   "text": "Linkin Park или Eminem?",
+   "options": [
+    "Linkin Park",
+    "Eminem"
+   ],
+   "predict": {
+    "kind": "majority",
+    "text": "Кого выбрало большинство: Linkin Park или Eminem?"
+   },
+   "story": {
+    "photo": "media/q/music.jpg",
+    "by": "anton",
+    "text": "Антон прислал оба — дипломатично."
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-fishki",
+   "kicker": "Вопрос 06 · Наши сокровища",
+   "text": "Ты {играл|играла} в фишки?",
+   "options": [
+    "Да",
+    "Нет"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Да",
+    "text": "Сколько из нас играли в фишки?"
+   },
+   "stat": {
+    "option": "Да",
+    "label": "играли в фишки"
+   },
+   "story": {
+    "photos": [
+     "media/q/fishki-1.jpg",
+     "media/q/fishki-2.jpg",
+     "media/q/fishki-3.jpg",
+     "media/q/fishki-4.jpg",
+     "media/q/fishki-5.jpg"
+    ],
+    "by": [
+     "vlad",
+     "sanya",
+     "pasha",
+     "lesha",
+     "margo"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-goodnight",
+   "kicker": "Вопрос 07 · Выбери свою сторону",
+   "text": "Перед сном ты {смотрел|смотрела}…",
+   "options": [
+    "«Спокойной ночи, малыши!»",
+    "«Калыханку»",
+    "Ничего, сразу спать"
+   ],
+   "predict": {
+    "kind": "majority",
+    "text": "Что смотрело перед сном большинство из нас?"
+   },
+   "story": {
+    "photo": "media/q/kalyhanka.jpg",
+    "by": "anya",
+    "text": "Вот где наше детство разошлось по разным странам."
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-carpets",
+   "kicker": "Вопрос 08 · Общее воспоминание",
+   "text": "Помнишь, как ковры зимой выносили чистить на снег?",
+   "options": [
+    "Помню",
+    "Не было такого"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Помню",
+    "text": "Сколько из нас помнят, как ковры чистили снегом?"
+   },
+   "stat": {
+    "option": "Помню",
+    "label": "чистили ковры снегом"
+   },
+   "story": {
+    "photo": "media/q/carpets.jpg",
+    "by": "alina"
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-laser",
+   "kicker": "Вопрос 09 · Наши сокровища",
+   "text": "У тебя был лазерный брелок-указка с насадками?",
+   "options": [
+    "Да",
+    "Нет"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Да",
+    "text": "Сколько из нас светили лазерной указкой куда не надо?"
+   },
+   "stat": {
+    "option": "Да",
+    "label": "светили лазерной указкой куда не надо"
+   },
+   "story": {
+    "photos": [
+     "media/q/laser-1.jpg",
+     "media/q/laser-2.jpg",
+     "media/q/laser-3.jpg"
+    ],
+    "by": [
+     "vlad2",
+     "pasha",
+     "lesha"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-phone",
+   "kicker": "Вопрос 10 · Что выберет большинство?",
+   "text": "Твой первый мобильник — это…",
+   "options": [
+    "Nokia",
+    "Siemens",
+    "Samsung",
+    "Другой"
+   ],
+   "predict": {
+    "kind": "majority",
+    "text": "Какой первый мобильник был у большинства?"
+   },
+   "story": {
+    "photos": [
+     "media/q/phone-1.jpg",
+     "media/q/phone-2.jpg"
+    ],
+    "by": [
+     "vlad2",
+     "margo"
+    ],
+    "title": "Siemens у Влэда, рингтоны за 50 копеек у Марго"
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-bombaster",
+   "kicker": "Вопрос 11 · Коллективная ностальгия",
+   "text": "Помнишь вкус сухариков «Бомбастер»?",
+   "options": [
+    "Помню",
+    "Не пробовал(а)"
+   ],
+   "predict": {
+    "kind": "count",
+    "target": "Помню",
+    "text": "Сколько из нас помнят вкус «Бомбастера»?"
+   },
+   "stat": {
+    "option": "Помню",
+    "label": "помнят вкус «Бомбастера»"
+   },
+   "story": {
+    "photo": "media/q/bombaster.jpg",
+    "by": "kate"
+   }
+  },
+  {
+   "type": "question",
+   "id": "q-gift",
+   "kicker": "Вопрос 12 · Выбери свою сторону",
+   "text": "Сладкий новогодний подарок — что ты с ним {делал|делала}?",
+   "options": [
+    "Съесть за один вечер",
+    "Растянуть до весны"
+   ],
+   "predict": {
+    "kind": "majority",
+    "text": "Сладкий подарок: как поступало большинство?"
+   },
+   "story": {
+    "photo": "media/q/gift.jpg",
+    "by": "sanya"
+   }
+  },
+  {
+   "type": "leaderboard",
+   "kicker": "После раунда 1",
+   "title": "Лучшие предсказатели"
+  },
+  {
+   "type": "title",
+   "kicker": "Раунд 2",
+   "title": "Узнай своего ребёнка",
+   "text": "Перед вами детство неизвестной семьи: воспоминания двух людей, перемешанные в один мир.\nПары — узнаёте себя? Остальные — угадывайте с телефонов."
+  },
+  {
+   "type": "couple",
+   "id": "c-sanya-vlad",
+   "kicker": "Узнай своего ребёнка · Семья 1 из 6",
+   "couple": "sanya-vlad",
+   "items": [
+    {
+     "img": "media/c/sanya-vlad/1.jpg",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/2.jpg",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/3.jpg",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/4.jpg",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/5.jpg",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/6.jpg",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/7.jpg",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/8.jpg",
+     "from": "sanya"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/sanya-vlad/1.jpg",
+     "text": "Машинка на пульте",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/2.jpg",
+     "text": "«Маленькая фея»",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/3.jpg",
+     "text": "Тамагочи",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/4.jpg",
+     "text": "И ещё один тамагочи",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/5.jpg",
+     "text": "Велосипед «Аист»",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/6.jpg",
+     "text": "Снежинки на окнах",
+     "from": "sanya"
+    },
+    {
+     "img": "media/c/sanya-vlad/7.jpg",
+     "text": "«Лаки Бой»",
+     "from": "vlad"
+    },
+    {
+     "img": "media/c/sanya-vlad/8.jpg",
+     "text": "И ещё один «Лаки Бой»",
+     "from": "sanya"
+    }
+   ],
+   "portrait": "portrait/sanya-vlad",
+   "caption": "Оба независимо прислали тамагочи и «Лаки Бой». Совпадение? Не думаем."
+  },
+  {
+   "type": "couple",
+   "id": "c-anya-pasha",
+   "kicker": "Узнай своего ребёнка · Семья 2 из 6",
+   "couple": "anya-pasha",
+   "items": [
+    {
+     "img": "media/c/anya-pasha/1.jpg",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/2.jpg",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/3.jpg",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/4.jpg",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/5.jpg",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/6.jpg",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/7.jpg",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/8.jpg",
+     "from": "pasha"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/anya-pasha/1.jpg",
+     "text": "Магнитная рисовалка",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/2.jpg",
+     "text": "Кассета и карандаш",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/3.jpg",
+     "text": "Бумажные куклы",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/4.jpg",
+     "text": "Фильмоскоп",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/5.jpg",
+     "text": "Мелки на асфальте",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/6.jpg",
+     "text": "Ящерки из бисера",
+     "from": "pasha"
+    },
+    {
+     "img": "media/c/anya-pasha/7.jpg",
+     "text": "Тарзанка над водой",
+     "from": "anya"
+    },
+    {
+     "img": "media/c/anya-pasha/8.jpg",
+     "text": "«Хуго» по телевизору",
+     "from": "pasha"
+    }
+   ],
+   "portrait": "portrait/anya-pasha",
+   "caption": "Она рисует на асфальте и шьёт платья бумажным куклам, он перематывает кассеты и смотрит диафильмы. Идеальный ребёнок-творец."
+  },
+  {
+   "type": "couple",
+   "id": "c-kate-anton",
+   "couple": "kate-anton",
+   "items": [
+    {
+     "img": "media/c/kate-anton/1.jpg",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/2.jpg",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/3.jpg",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/4.jpg",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/5.jpg",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/6.jpg",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/7.jpg",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/8.jpg",
+     "from": "anton"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/kate-anton/1.jpg",
+     "text": "«Секреты Сабрины»",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/2.jpg",
+     "text": "Семечки «для большой компании»",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/3.jpg",
+     "text": "Лак для волос с блёстками",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/4.jpg",
+     "text": "«Челси» сезона 2004/05",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/5.jpg",
+     "text": "Фломастеры-воздушки",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/6.jpg",
+     "text": "South Park",
+     "from": "anton"
+    },
+    {
+     "img": "media/c/kate-anton/7.jpg",
+     "text": "«Неугомонные детки»",
+     "from": "kate"
+    },
+    {
+     "img": "media/c/kate-anton/8.jpg",
+     "text": "Кеды",
+     "from": "anton"
+    }
+   ],
+   "portrait": "portrait/kate-anton",
+   "caption": "Блёстки, «Сабрина» и «Челси» 2005-го. Этот ребёнок будет болеть за футбол с накладными ногтями.",
+   "kicker": "Узнай своего ребёнка · Семья 3 из 6"
+  },
+  {
+   "type": "couple",
+   "id": "c-alina-vlad",
+   "kicker": "Узнай своего ребёнка · Семья 4 из 6",
+   "couple": "alina-vlad",
+   "items": [
+    {
+     "img": "media/c/alina-vlad/1.jpg",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/2.jpg",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/3.jpg",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/4.jpg",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/5.jpg",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/6.jpg",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/7.jpg",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/8.jpg",
+     "from": "vlad2"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/alina-vlad/1.jpg",
+     "text": "Снежная крепость",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/2.jpg",
+     "text": "Пятнашки",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/3.jpg",
+     "text": "Резиночка",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/4.jpg",
+     "text": "«Ревит» вместо конфет",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/5.jpg",
+     "text": "Кольцо-леденец",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/6.jpg",
+     "text": "Плюшевый Иа",
+     "from": "vlad2"
+    },
+    {
+     "img": "media/c/alina-vlad/7.jpg",
+     "text": "Конфетные бусы",
+     "from": "alina"
+    },
+    {
+     "img": "media/c/alina-vlad/8.jpg",
+     "text": "И ещё одни конфетные бусы",
+     "from": "vlad2"
+    }
+   ],
+   "portrait": "portrait/alina-vlad",
+   "caption": "Оба прислали конфетные бусы. Этот ребёнок точно будет сладкоежкой."
+  },
+  {
+   "type": "couple",
+   "id": "c-dash-jen",
+   "couple": "dash-jen",
+   "items": [
+    {
+     "img": "media/c/dash-jen/w1.jpg",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w2.jpg",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w3.jpg",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w4.jpg",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w5.jpg",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w6.jpg",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w7.jpg",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w8.jpg",
+     "from": "ian"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/dash-jen/w1.jpg",
+     "text": "Диснеевские кассеты",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w2.jpg",
+     "text": "Кулон с вербеной",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w3.jpg",
+     "text": "Заколки-щёлкалки",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w4.jpg",
+     "text": "«Дневники вампира» до утра",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w5.jpg",
+     "text": "Домик из одеял",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w6.jpg",
+     "text": "Осиновые колья",
+     "from": "ian"
+    },
+    {
+     "img": "media/c/dash-jen/w7.jpg",
+     "text": "Вампирские зубы из набора",
+     "from": "dash"
+    },
+    {
+     "img": "media/c/dash-jen/w8.jpg",
+     "text": "И настоящие клыки",
+     "from": "ian"
+    }
+   ],
+   "portrait": "portrait/dash-jen",
+   "portraitTitle": "Знакомьтесь, ваше бессмертное будущее!",
+   "caption": "Оба принесли клыки: Дэш знала, к чему готовиться, ещё в детстве. Малыш будет спать до обеда и обходить стороной чеснок в киндере.",
+   "kicker": "Узнай своего ребёнка · Семья 5 из 6"
+  },
+  {
+   "type": "couple",
+   "id": "c-margo-lesha",
+   "kicker": "Узнай своего ребёнка · Семья 6 из 6",
+   "couple": "margo-lesha",
+   "items": [
+    {
+     "img": "media/c/margo-lesha/1.jpg",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/2.jpg",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/3.jpg",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/4.jpg",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/5.jpg",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/6.jpg",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/7.jpg",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/8.jpg",
+     "from": "lesha"
+    }
+   ],
+   "revealItems": [
+    {
+     "img": "media/c/margo-lesha/1.jpg",
+     "text": "Winx",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/2.jpg",
+     "text": "Sega и Соник",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/3.jpg",
+     "text": "Чеснок в киндере от простуды",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/4.jpg",
+     "text": "Бальзам «Звёздочка»",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/5.jpg",
+     "text": "Заколки-бабочки",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/6.jpg",
+     "text": "Солдатики",
+     "from": "lesha"
+    },
+    {
+     "img": "media/c/margo-lesha/7.jpg",
+     "text": "«Рыжий Ап»",
+     "from": "margo"
+    },
+    {
+     "img": "media/c/margo-lesha/8.jpg",
+     "text": "«Кириешки»",
+     "from": "lesha"
+    }
+   ],
+   "portrait": "portrait/margo-lesha",
+   "caption": "Чеснок в киндере и «Звёздочка»: от простуды наш малыш защищён с двух сторон."
+  },
+  {
+   "type": "leaderboard",
+   "kicker": "Итоги игры",
+   "title": "Кто лучше всех знает нашу компанию"
+  },
+  {
+   "type": "title",
+   "kicker": "Финал",
+   "title": "Наше детство в цифрах и картинках"
+  },
+  {
+   "type": "stats",
+   "kicker": "LIFE IS BEAUTIFUL · WHEN WE WERE KIDS",
+   "title": "Оказывается, мы росли не так уж по-разному.",
+   "together": true,
+   "togetherLabel": "оказались вместе сегодня"
+  },
+  {
+   "type": "matches",
+   "kicker": "Наше детство в картинках",
+   "title": "Что вы прислали, не сговариваясь",
+   "items": [
+    {
+     "img": "media/q/brick-1.jpg",
+     "label": "Brick Game",
+     "by": [
+      "vlad2",
+      "pasha",
+      "dash",
+      "lesha",
+      "margo"
+     ]
+    },
+    {
+     "img": "media/q/fishki-4.jpg",
+     "label": "Фишки",
+     "by": [
+      "vlad",
+      "sanya",
+      "pasha",
+      "lesha",
+      "margo"
+     ]
+    },
+    {
+     "img": "media/q/blanket-4.jpg",
+     "label": "Дом из одеял и подушек",
+     "by": [
+      "anya",
+      "alina",
+      "dash",
+      "margo"
+     ]
+    },
+    {
+     "img": "media/q/bread-1.jpg",
+     "label": "Горбушка по дороге из магазина",
+     "by": [
+      "anya",
+      "alina",
+      "dash",
+      "margo"
+     ]
+    },
+    {
+     "img": "media/m/tamagotchi.jpg",
+     "label": "Тамагочи",
+     "by": [
+      "vlad",
+      "sanya",
+      "dash"
+     ]
+    },
+    {
+     "img": "media/q/laser-1.jpg",
+     "label": "Лазерная указка",
+     "by": [
+      "vlad2",
+      "pasha",
+      "lesha"
+     ]
+    },
+    {
+     "img": "media/m/rooster.jpg",
+     "label": "Петушки на палочке",
+     "by": [
+      "vlad2",
+      "alina",
+      "lesha"
+     ]
+    },
+    {
+     "img": "media/m/newyear.jpg",
+     "label": "Новый год у телевизора",
+     "by": [
+      "anya",
+      "dash",
+      "margo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "title": "Что я хочу, чтобы у нашего малыша было из твоего детства",
+   "items": [
+    {
+     "guest": "anya",
+     "text": "Лето с тарзанкой над водой, костёр до ночи и клубнику прямо с грядки. И твоё умение радоваться жизни на полную.",
+     "gallery": [
+      "media/people/anya/01.jpg",
+      "media/people/anya/02.jpg",
+      "media/people/anya/03.jpg",
+      "media/people/anya/04.jpg",
+      "media/people/anya/05.jpg",
+      "media/people/anya/06.jpg",
+      "media/people/anya/07.jpg",
+      "media/people/anya/08.jpg",
+      "media/people/anya/09.jpg",
+      "media/people/anya/10.jpg",
+      "media/people/anya/11.jpg",
+      "media/people/anya/12.jpg",
+      "media/people/anya/13.jpg",
+      "media/people/anya/14.jpg",
+      "media/people/anya/15.jpg",
+      "media/people/anya/16.jpg",
+      "media/people/anya/17.jpg",
+      "media/people/anya/18.jpg",
+      "media/people/anya/19.jpg",
+      "media/people/anya/20.jpg",
+      "media/people/anya/21.jpg",
+      "media/people/anya/22.jpg",
+      "media/people/anya/23.jpg",
+      "media/people/anya/24.jpg",
+      "media/people/anya/25.jpg",
+      "media/people/anya/26.jpg",
+      "media/people/anya/27.jpg",
+      "media/people/anya/28.jpg",
+      "media/people/anya/29.jpg",
+      "media/people/anya/30.jpg",
+      "media/people/anya/31.jpg",
+      "media/people/anya/32.jpg",
+      "media/people/anya/33.jpg",
+      "media/people/anya/34.jpg",
+      "media/people/anya/35.jpg",
+      "media/people/anya/36.jpg",
+      "media/people/anya/37.jpg"
+     ]
+    },
+    {
+     "guest": "pasha",
+     "text": "Фильмоскоп и диафильмы на стене, кассету, которую перематывают карандашом, и любопытство, с которым разбирают всё, что светится и пищит.",
+     "gallery": [
+      "media/people/pasha/01.jpg",
+      "media/people/pasha/02.jpg",
+      "media/people/pasha/03.jpg",
+      "media/people/pasha/04.jpg",
+      "media/people/pasha/05.jpg",
+      "media/people/pasha/06.jpg",
+      "media/people/pasha/07.jpg",
+      "media/people/pasha/08.jpg",
+      "media/people/pasha/09.jpg",
+      "media/people/pasha/10.jpg",
+      "media/people/pasha/11.jpg",
+      "media/people/pasha/12.jpg",
+      "media/people/pasha/13.jpg",
+      "media/people/pasha/14.jpg",
+      "media/people/pasha/15.jpg",
+      "media/people/pasha/16.jpg",
+      "media/people/pasha/17.jpg",
+      "media/people/pasha/18.jpg",
+      "media/people/pasha/19.jpg"
+     ]
+    },
+    {
+     "guest": "sanya",
+     "text": "Снежинки на окнах, фенечки для лучших друзей и сладкий новогодний подарок, который хочется растянуть до весны.",
+     "gallery": [
+      "media/people/sanya/01.jpg",
+      "media/people/sanya/02.jpg",
+      "media/people/sanya/03.jpg",
+      "media/people/sanya/04.jpg",
+      "media/people/sanya/05.jpg",
+      "media/people/sanya/06.jpg",
+      "media/people/sanya/07.jpg",
+      "media/people/sanya/08.jpg",
+      "media/people/sanya/09.jpg",
+      "media/people/sanya/10.jpg",
+      "media/people/sanya/11.jpg",
+      "media/people/sanya/12.jpg",
+      "media/people/sanya/13.jpg",
+      "media/people/sanya/14.jpg",
+      "media/people/sanya/15.jpg",
+      "media/people/sanya/16.jpg",
+      "media/people/sanya/17.jpg"
+     ]
+    },
+    {
+     "guest": "vlad",
+     "text": "Зелёный «Аист», на котором можно уехать за гаражи и вернуться к ужину. И машинку на пульте — чтобы было чем удивлять папу.",
+     "gallery": [
+      "media/people/vlad/01.jpg",
+      "media/people/vlad/02.jpg",
+      "media/people/vlad/03.jpg",
+      "media/people/vlad/04.jpg",
+      "media/people/vlad/05.jpg",
+      "media/people/vlad/06.jpg",
+      "media/people/vlad/07.jpg",
+      "media/people/vlad/08.jpg",
+      "media/people/vlad/09.jpg",
+      "media/people/vlad/10.jpg"
+     ]
+    },
+    {
+     "guest": "alina",
+     "text": "Снежную крепость во дворе, яблоки, разложенные по всему полу, и погреб, полный бабушкиных банок. Чтобы дома всегда было тепло и всего хватало.",
+     "gallery": [
+      "media/people/alina/01.jpg",
+      "media/people/alina/02.jpg",
+      "media/people/alina/03.jpg",
+      "media/people/alina/04.jpg",
+      "media/people/alina/05.jpg",
+      "media/people/alina/06.jpg",
+      "media/people/alina/07.jpg",
+      "media/people/alina/08.jpg",
+      "media/people/alina/09.jpg",
+      "media/people/alina/10.jpg",
+      "media/people/alina/11.jpg",
+      "media/people/alina/12.jpg",
+      "media/people/alina/13.jpg",
+      "media/people/alina/14.jpg",
+      "media/people/alina/15.jpg",
+      "media/people/alina/16.jpg",
+      "media/people/alina/17.jpg",
+      "media/people/alina/18.jpg",
+      "media/people/alina/19.jpg",
+      "media/people/alina/20.jpg",
+      "media/people/alina/21.jpg"
+     ]
+    },
+    {
+     "guest": "vlad2",
+     "text": "Тома Сойера на полке, пятнашки в кармане и ручку с десятью цветами — чтобы каждый день был немного приключением.",
+     "gallery": [
+      "media/people/vlad2/01.jpg",
+      "media/people/vlad2/02.jpg",
+      "media/people/vlad2/03.jpg",
+      "media/people/vlad2/04.jpg",
+      "media/people/vlad2/05.jpg",
+      "media/people/vlad2/06.jpg",
+      "media/people/vlad2/07.jpg",
+      "media/people/vlad2/08.jpg",
+      "media/people/vlad2/09.jpg",
+      "media/people/vlad2/10.jpg",
+      "media/people/vlad2/11.jpg",
+      "media/people/vlad2/12.jpg",
+      "media/people/vlad2/13.jpg",
+      "media/people/vlad2/14.jpg",
+      "media/people/vlad2/15.jpg",
+      "media/people/vlad2/16.jpg"
+     ]
+    },
+    {
+     "guest": "anton",
+     "text": "Семечки «для большой компании» и друзей, которые соберутся на матч. А чувство юмора уровня South Park — но это, пожалуйста, попозже.",
+     "gallery": [
+      "media/people/anton/01.jpg",
+      "media/people/anton/02.jpg",
+      "media/people/anton/03.jpg",
+      "media/people/anton/04.jpg",
+      "media/people/anton/05.jpg",
+      "media/people/anton/06.jpg",
+      "media/people/anton/07.jpg",
+      "media/people/anton/08.jpg",
+      "media/people/anton/09.jpg",
+      "media/people/anton/10.jpg",
+      "media/people/anton/11.jpg",
+      "media/people/anton/12.jpg"
+     ]
+    },
+    {
+     "guest": "kate",
+     "text": "Фломастеры-воздушки, лак с блёстками и «Секреты Сабрины» — чтобы малыш с детства знал: немного магии и блеска никогда не помешают.",
+     "gallery": [
+      "media/people/kate/01.jpg",
+      "media/people/kate/02.jpg",
+      "media/people/kate/03.jpg",
+      "media/people/kate/04.jpg",
+      "media/people/kate/05.jpg",
+      "media/people/kate/06.jpg",
+      "media/people/kate/07.jpg",
+      "media/people/kate/08.jpg",
+      "media/people/kate/09.jpg",
+      "media/people/kate/10.jpg",
+      "media/people/kate/11.jpg",
+      "media/people/kate/12.jpg",
+      "media/people/kate/13.jpg",
+      "media/people/kate/14.jpg",
+      "media/people/kate/15.jpg",
+      "media/people/kate/16.jpg",
+      "media/people/kate/17.jpg",
+      "media/people/kate/18.jpg",
+      "media/people/kate/19.jpg",
+      "media/people/kate/20.jpg"
+     ]
+    },
+    {
+     "guest": "dash",
+     "text": "Вечера с диснеевскими мультиками, домик из одеял и бабушкины руки, которые лепят пельмени. Всё самое уютное, что только бывает.",
+     "gallery": [
+      "media/people/dash/01.jpg",
+      "media/people/dash/02.jpg",
+      "media/people/dash/03.jpg",
+      "media/people/dash/04.jpg",
+      "media/people/dash/05.jpg",
+      "media/people/dash/06.jpg",
+      "media/people/dash/07.jpg",
+      "media/people/dash/08.jpg",
+      "media/people/dash/09.jpg",
+      "media/people/dash/10.jpg",
+      "media/people/dash/11.jpg",
+      "media/people/dash/12.jpg",
+      "media/people/dash/13.jpg",
+      "media/people/dash/14.jpg",
+      "media/people/dash/15.jpg",
+      "media/people/dash/16.jpg",
+      "media/people/dash/17.jpg",
+      "media/people/dash/18.jpg",
+      "media/people/dash/19.jpg"
+     ]
+    },
+    {
+     "guest": "lesha",
+     "text": "Sega по выходным, футбол во дворе до темноты и «Звёздочку» на всякий случай. И твоё умение оставаться немного мальчишкой — малышу с таким папой очень повезёт.",
+     "gallery": [
+      "media/people/lesha/01.jpg",
+      "media/people/lesha/02.jpg",
+      "media/people/lesha/03.jpg",
+      "media/people/lesha/04.jpg",
+      "media/people/lesha/05.jpg",
+      "media/people/lesha/06.jpg",
+      "media/people/lesha/07.jpg",
+      "media/people/lesha/08.jpg",
+      "media/people/lesha/09.jpg",
+      "media/people/lesha/10.jpg",
+      "media/people/lesha/11.jpg",
+      "media/people/lesha/12.jpg",
+      "media/people/lesha/13.jpg",
+      "media/people/lesha/14.jpg",
+      "media/people/lesha/15.jpg",
+      "media/people/lesha/16.jpg",
+      "media/people/lesha/17.jpg",
+      "media/people/lesha/18.jpg",
+      "media/people/lesha/19.jpg",
+      "media/people/lesha/20.jpg",
+      "media/people/lesha/21.jpg",
+      "media/people/lesha/22.jpg",
+      "media/people/lesha/23.jpg",
+      "media/people/lesha/24.jpg",
+      "media/people/lesha/25.jpg",
+      "media/people/lesha/26.jpg",
+      "media/people/lesha/27.jpg",
+      "media/people/lesha/28.jpg",
+      "media/people/lesha/29.jpg",
+      "media/people/lesha/30.jpg",
+      "media/people/lesha/31.jpg",
+      "media/people/lesha/32.jpg",
+      "media/people/lesha/33.jpg",
+      "media/people/lesha/34.jpg",
+      "media/people/lesha/35.jpg",
+      "media/people/lesha/36.jpg",
+      "media/people/lesha/37.jpg",
+      "media/people/lesha/38.jpg",
+      "media/people/lesha/39.jpg",
+      "media/people/lesha/40.jpg",
+      "media/people/lesha/41.jpg",
+      "media/people/lesha/42.jpg",
+      "media/people/lesha/43.jpg",
+      "media/people/lesha/44.jpg",
+      "media/people/lesha/45.jpg",
+      "media/people/lesha/46.jpg",
+      "media/people/lesha/47.jpg"
+     ]
+    }
+   ],
+   "layout": "wall"
+  },
+  {
+   "type": "end",
+   "title": "Life is beautiful",
+   "text": "Спасибо, что вы сегодня здесь. Все вместе."
+  }
+ ],
+ "extras": [
+  {
+   "id": "ian",
+   "name": "Йен",
+   "g": "m",
+   "avatar": "media/avatars/ian.jpg",
+   "photo": "media/guests/ian.jpg"
+  }
+ ]
+}

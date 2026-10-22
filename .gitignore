@@ -1,0 +1,7 @@
+# progress of a particular game night
+state.json
+state.json.tmp
+# system junk
+.DS_Store
+__pycache__/
+*.pyc
